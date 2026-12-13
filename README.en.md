@@ -44,7 +44,7 @@ The demo prints a fictional course tree. It does not contact a platform, read cr
 
 ## Releases and licensing
 
-V2.19.99 is an optional update for V2.19.78 through V2.19.98. Those versions remain usable; previously retired versions keep their existing update requirements.
+As of December 14, 2026, clients older than V2.19.99 must upgrade to V2.19.99 to continue using download services. V2.19.99 does not update itself. If automatic updating fails, install the current download manually. The policy takes effect on subsequent version, heartbeat, or course-authorization checks.
 
 The current official Windows release is **V2.19.99**, dated **2026-12-13**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.19.99-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
 
