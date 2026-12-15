@@ -44,9 +44,9 @@ The demo prints a fictional course tree. It does not contact a platform, read cr
 
 ## Releases and licensing
 
-As of December 14, 2026, clients older than V2.19.99 must upgrade to V2.19.99 to continue using download services. V2.19.99 does not update itself. If automatic updating fails, install the current download manually. The policy takes effect on subsequent version, heartbeat, or course-authorization checks.
+V2.19.99 users can upgrade to V2.20.00 or continue using download services. V2.19.98 and earlier remain subject to the existing required-update rules and are directed to V2.20.00. V2.20.00 users are up to date.
 
-The current official Windows release is **V2.19.99**, dated **2026-12-13**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.19.99-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
+The current official Windows release is **V2.20.00**, dated **2026-12-15**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.20.00-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
 
 Public code and documentation use the [MIT License](LICENSE). The official client binaries and their third-party components have separate terms; see [NOTICE](NOTICE.md). Only save content you have permission to access and retain.
 
