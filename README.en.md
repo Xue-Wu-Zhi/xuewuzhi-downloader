@@ -44,9 +44,9 @@ The demo prints a fictional course tree. It does not contact a platform, read cr
 
 ## Releases and licensing
 
-V2.20.40 fixes a course catalog error in the New Oriental university exam course selector for members. If you use V2.19.99, V2.20.00, V2.20.10, V2.20.20 or V2.20.30, you can update to V2.20.40 at startup or keep your current version. Earlier versions retain their existing update requirements. Users already on V2.20.40 will not be prompted to reinstall it.
+Download and install V2.20.50 manually. Users on V2.19.99, V2.20.00, V2.20.10, V2.20.20 and V2.20.30 can still choose to update to V2.20.40 or keep their current version. Earlier update requirements are unchanged. V2.20.40 and V2.20.50 will not prompt for a reinstall or downgrade.
 
-The current official Windows release is **V2.20.40**, dated **2026-12-21**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.20.40-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
+The current official Windows release is **V2.20.50**, dated **2026-12-22**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.20.50-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
 
 Public code and documentation use the [MIT License](LICENSE). The official client binaries and their third-party components have separate terms; see [NOTICE](NOTICE.md). Only save content you have permission to access and retain.
 
