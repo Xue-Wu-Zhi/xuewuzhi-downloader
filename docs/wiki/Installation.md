@@ -3,11 +3,13 @@
 
 ## 下载哪个文件
 
-打开 [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)，下载 `xuewuzhi-downloader-2.20.20-windows.exe`，这是官方 Windows 客户端。
+V2.20.40 修复了新东方大学考试会员自选时课程目录解析失败的问题。请手动下载安装。自动更新目标仍为 V2.20.20。V2.19.99、V2.20.00 和 V2.20.10 可选择更新，更早版本沿用原有强制更新规则。V2.20.20、V2.20.30 和 V2.20.40 均不会收到更新或降级提示。
+
+打开 [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)，下载 `xuewuzhi-downloader-2.20.40-windows.exe`，这是官方 Windows 客户端。
 
 | 文件 | 用途 |
 | --- | --- |
-| `xuewuzhi-downloader-2.20.20-windows.exe` | Windows 客户端发布包 |
+| `xuewuzhi-downloader-2.20.40-windows.exe` | Windows 客户端发布包 |
 | `SHA256SUMS.txt` | 与发布包配套的完整性校验值 |
 | GitHub 自动生成的 Source code | 公开骨架与文档，不包含完整下载器 |
 
@@ -30,8 +32,8 @@
 在下载目录打开 PowerShell：
 
 ```powershell
-Get-FileHash -LiteralPath '.\xuewuzhi-downloader-2.20.20-windows.exe' -Algorithm SHA256
-Get-AuthenticodeSignature -LiteralPath '.\xuewuzhi-downloader-2.20.20-windows.exe' |
+Get-FileHash -LiteralPath '.\xuewuzhi-downloader-2.20.40-windows.exe' -Algorithm SHA256
+Get-AuthenticodeSignature -LiteralPath '.\xuewuzhi-downloader-2.20.40-windows.exe' |
     Select-Object Status, @{Name='Publisher'; Expression={$_.SignerCertificate.Subject}}
 ```
 
