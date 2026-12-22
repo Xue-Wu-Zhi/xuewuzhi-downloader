@@ -44,7 +44,7 @@ The demo prints a fictional course tree. It does not contact a platform, read cr
 
 ## Releases and licensing
 
-Download and install V2.20.50 manually. Users on V2.19.99, V2.20.00, V2.20.10, V2.20.20 and V2.20.30 can still choose to update to V2.20.40 or keep their current version. Earlier update requirements are unchanged. V2.20.40 and V2.20.50 will not prompt for a reinstall or downgrade.
+As of December 23, 2026, you must update older Windows clients to V2.20.50 to continue using the service. Follow the update prompt. If the automatic update fails, download the V2.20.50 installer and run it over your existing installation. If you already use V2.20.50, no action is needed.
 
 The current official Windows release is **V2.20.50**, dated **2026-12-22**. The public scaffold is version **0.1.0**. Download `xuewuzhi-downloader-2.20.50-windows.exe` from [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest); the automatically generated source archives contain only this public repository.
 
