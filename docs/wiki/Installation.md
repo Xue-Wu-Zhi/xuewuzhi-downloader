@@ -3,7 +3,7 @@
 
 ## 下载哪个文件
 
-V2.20.60 可手动下载安装。旧版 Windows 客户端仍须更新至 V2.20.50，已安装 V2.20.50 的用户可继续使用。V2.20.60 不会提示降级。
+V2.20.50 用户可选择更新至 V2.20.60，也可跳过更新继续使用。更早版本仍须更新，按提示即可直接升级至 V2.20.60。已安装 V2.20.60 的用户不会收到重复更新提示。若自动更新失败，请下载V2.20.60 安装包覆盖安装。
 
 打开 [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)，下载 `xuewuzhi-downloader-2.20.60-windows.exe`，这是官方 Windows 客户端。
 
