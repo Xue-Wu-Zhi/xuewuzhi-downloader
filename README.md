@@ -9,7 +9,7 @@
 **网课视频下载 · 课件下载 · 直播回放保存 · 三分屏课程处理**
 
 <p>
-  <a href="https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest"><img src="assets/badge-release.svg" alt="Windows 客户端 V2.20.60"></a>
+  <a href="https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest"><img src="assets/badge-release.svg" alt="Windows 客户端 V2.20.61"></a>
   <a href="docs/wiki/Platforms.md"><img src="assets/badge-guides.svg" alt="160 项公开使用指南"></a>
   <a href="LICENSE"><img src="assets/badge-license.svg" alt="公开骨架 MIT License"></a>
 </p>
@@ -53,7 +53,7 @@
 
 ### 1. 下载客户端
 
-打开 **[最新 Release](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)**，选择 `xuewuzhi-downloader-2.20.60-windows.exe`。这是 Windows 客户端；GitHub 自动生成的 `Source code` 压缩包是本仓库的开源骨架。
+打开 **[最新 Release](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)**，选择 `xuewuzhi-downloader-2.20.61-windows.exe`。这是 Windows 客户端；GitHub 自动生成的 `Source code` 压缩包是本仓库的开源骨架。
 
 ### 2. 找到课程
 
@@ -203,11 +203,11 @@ python -m xuewuzhi_downloader platforms --query MOOC
 
 ## 版本与下载
 
-**官方 Windows 客户端：V2.20.60 · 2026-12-23**
+**官方 Windows 客户端：V2.20.61 · 2026-12-25**
 
-V2.20.50 用户可选择更新至 V2.20.60，也可跳过更新继续使用。更早版本仍须更新，按提示即可直接升级至 V2.20.60。已安装 V2.20.60 的用户不会收到重复更新提示。若自动更新失败，请下载V2.20.60 安装包覆盖安装。
+V2.20.61 可手动下载安装，自动更新目标仍为 V2.20.60。已安装 V2.20.00 至 V2.20.60 的用户可继续使用。V2.19 系列旧版用户仍须按提示更新到 V2.20.60。V2.20.61 不会提示降级。
 
-下载与文件信息见 [Release 说明](docs/releases/v2.20.60.md)，文件校验见 [校验指南](docs/wiki/Release-and-Checksums.md)。公开骨架单独使用 `0.1.0` 版本号。
+下载与文件信息见 [Release 说明](docs/releases/v2.20.61.md)，文件校验见 [校验指南](docs/wiki/Release-and-Checksums.md)。公开骨架单独使用 `0.1.0` 版本号。
 
 [**获取最新客户端**](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)　 · 　[官网备用下载](https://www.xuewuzhi.cn/downloader)　 · 　[版本记录](CHANGELOG.md)
 

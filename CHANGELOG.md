@@ -1,10 +1,12 @@
 # 客户端版本
 
-当前正式版：**V2.20.60** · Windows · 2026-12-23。
+当前正式版：**V2.20.61** · Windows · 2026-12-25。
 
-V2.20.50 用户可选择更新至 V2.20.60，也可跳过更新继续使用。更早版本仍须更新，按提示即可直接升级至 V2.20.60。已安装 V2.20.60 的用户不会收到重复更新提示。若自动更新失败，请下载V2.20.60 安装包覆盖安装。
+V2.20.61 可手动下载安装，自动更新目标仍为 V2.20.60。已安装 V2.20.00 至 V2.20.60 的用户可继续使用。V2.19 系列旧版用户仍须按提示更新到 V2.20.60。V2.20.61 不会提示降级。
 
-[下载当前正式版](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest) · [下载与文件校验](docs/releases/v2.20.60.md)
+[下载当前正式版](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest) · [下载与文件校验](docs/releases/v2.20.61.md)
+
+[V2.20.60](docs/releases/v2.20.60.md) · 2026-12-23
 
 [V2.20.50](docs/releases/v2.20.50.md) · 2026-12-22
 
