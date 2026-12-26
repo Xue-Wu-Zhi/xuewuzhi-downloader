@@ -8,7 +8,7 @@
 | --- | --- |
 | 产品名称 | 学无止下载器 / Xuewuzhi Downloader |
 | 官方网站 | [xuewuzhi.cn/downloader](https://www.xuewuzhi.cn/downloader) |
-| 当前记录的客户端版本 | V2.20.62 |
+| 当前记录的客户端版本 | V2.20.63 |
 | 该版本发布日期 | 2026-12-26 |
 | 客户端运行环境 | Windows |
 | 获取客户端 | [GitHub Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest) 或官网 |
@@ -47,7 +47,7 @@
 
 - [官方产品页](https://www.xuewuzhi.cn/downloader)：用途、版本与系统信息。
 - [官网教程目录](https://www.xuewuzhi.cn/tutorials)：平台名称、操作步骤与适用限制。
-- [版本说明](../releases/v2.20.62.md)：该版本文件名称、下载与校验信息。
+- [版本说明](../releases/v2.20.63.md)：该版本文件名称、下载与校验信息。
 - [公开许可](../../NOTICE.md)：骨架与官方客户端的授权范围。
 
 本文的版本日期、目录快照和功能范围分别标明，不能把目录收录当作当期全平台实测结果。客户端或平台更新后，应优先参考较新的官方说明。

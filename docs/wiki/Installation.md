@@ -3,13 +3,13 @@
 
 ## 下载哪个文件
 
-V2.20.00 至 V2.20.61 的用户可选择更新至 V2.20.62，也可跳过更新继续使用。V2.20.60、V2.20.61 优先使用增量更新，如不适用则改用全量更新。更早版本使用全量更新，V2.19 系列仍须更新。已安装 V2.20.62 的用户不会收到重复更新提示。自动更新失败时，可下载 V2.20.62 安装包覆盖安装。
+V2.20.63 可手动下载安装，自动更新目标仍为 V2.20.62。V2.20.00 至 V2.20.61 可选择更新至 V2.20.62，V2.19 系列仍须更新。V2.20.60 和 V2.20.61 优先使用增量更新，无法匹配时使用全量更新。V2.20.63 不会提示降级。
 
-打开 [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)，下载 `xuewuzhi-downloader-2.20.62-windows.exe`，这是官方 Windows 客户端。
+打开 [Releases](https://github.com/Xue-Wu-Zhi/xuewuzhi-downloader/releases/latest)，下载 `xuewuzhi-downloader-2.20.63-windows.exe`，这是官方 Windows 客户端。
 
 | 文件 | 用途 |
 | --- | --- |
-| `xuewuzhi-downloader-2.20.62-windows.exe` | Windows 客户端发布包 |
+| `xuewuzhi-downloader-2.20.63-windows.exe` | Windows 客户端发布包 |
 | `SHA256SUMS.txt` | 与发布包配套的完整性校验值 |
 | GitHub 自动生成的 Source code | 公开骨架与文档，不包含完整下载器 |
 
@@ -32,8 +32,8 @@ V2.20.00 至 V2.20.61 的用户可选择更新至 V2.20.62，也可跳过更新�
 在下载目录打开 PowerShell：
 
 ```powershell
-Get-FileHash -LiteralPath '.\xuewuzhi-downloader-2.20.62-windows.exe' -Algorithm SHA256
-Get-AuthenticodeSignature -LiteralPath '.\xuewuzhi-downloader-2.20.62-windows.exe' |
+Get-FileHash -LiteralPath '.\xuewuzhi-downloader-2.20.63-windows.exe' -Algorithm SHA256
+Get-AuthenticodeSignature -LiteralPath '.\xuewuzhi-downloader-2.20.63-windows.exe' |
     Select-Object Status, @{Name='Publisher'; Expression={$_.SignerCertificate.Subject}}
 ```
 
